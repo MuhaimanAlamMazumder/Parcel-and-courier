@@ -1,0 +1,67 @@
+[
+    {
+      "_id": 1,
+      "name": "Documents",
+      "description": "Important legal, academic, and office documents delivered securely.",
+      "image": "https://i.ibb.co/documents-parcel.png",
+      "category": "Documents",
+      "price": 2.50
+    },
+    {
+      "_id": 2,
+      "name": "Electronics Package",
+      "description": "Mobile phones, laptops, and electronic accessories with safe handling.",
+      "image": "https://i.ibb.co/electronics-parcel.png",
+      "category": "Electronics",
+      "price": 8.99
+    },
+    {
+      "_id": 3,
+      "name": "Clothing Parcel",
+      "description": "Shirts, pants, dresses, and fashion items neatly packed and delivered.",
+      "image": "https://i.ibb.co/clothing-parcel.png",
+      "category": "Fashion",
+      "price": 5.99
+    },
+    {
+      "_id": 4,
+      "name": "Gift Package",
+      "description": "Birthday, wedding, and special occasion gift deliveries.",
+      "image": "https://i.ibb.co/gift-parcel.png",
+      "category": "Gifts",
+      "price": 6.49
+    },
+    {
+      "_id": 5,
+      "name": "Grocery Parcel",
+      "description": "Daily essentials and grocery items delivered with care.",
+      "image": "https://i.ibb.co.com/Kxz7MznR/6895997.jpg",
+      "category": "popular",
+      "price": 4.99
+    },
+    {
+      "_id": 6,
+      "name": "Medical Supplies",
+      "description": "Medicines and medical equipment with priority handling.",
+      "image": "https://i.ibb.co.com/fd4ygrBW/43331.jpg",
+      "category": "popular",
+      "price": 3.99
+    },
+    {
+      "_id": 7,
+      "name": "Fragile Items",
+      "description": "Glassware and delicate items with extra protective packaging.",
+      "image": "https://i.ibb.co.com/bgR9XvJM/small-business-owner-packing-product-parcel-boxes-delivery.jpg",
+      "category": "popular",
+      "price": 9.49
+    },
+    {
+      "_id": 8,
+      "name": "Bulk Shipment",
+      "description": "Large and heavy parcels suitable for business deliveries.",
+      "image": "https://i.ibb.co.com/8gdhqWM7/container-vessel-hamburg-harbor.jpg",
+      "category": "popular",
+      "price": 15.99
+    }
+  ]
+  
